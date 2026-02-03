@@ -1,0 +1,8 @@
+{
+  "name": "SobatBranding - Digital Marketplace Blueprint",
+  "description": "A comprehensive digital services marketplace platform design and prototype for the Indonesian market, featuring order management, escrow systems, and professional dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
